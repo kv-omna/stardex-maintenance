@@ -1,6 +1,6 @@
 {
   "name": "stardex-maintenance",
-  "version": "0.16.0",
+  "version": "0.16.1",
   "description": "Stardex hygiene for Omna: weekly emails and bounces, do-not-contact with expiry, non-negotiables, location tags and pipeline stages logged to a Google Sheet tracker, plus a daily scorecard sync from Granola.",
   "author": {
     "name": "Kah Vern Chiang"

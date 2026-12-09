@@ -23,3 +23,6 @@ Anything the run can't decide is left unchanged and listed at the end of the run
 
 ## Needs
 Stardex, Gmail, Google Calendar, Google Sheets, Google Drive, Granola, Slack, all signed in with your Omna account. Ashby optional.
+
+## Changelog
+- 0.16.1: sync test, no behaviour changes.
