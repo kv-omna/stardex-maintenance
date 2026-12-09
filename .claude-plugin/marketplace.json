@@ -1,0 +1,14 @@
+{
+  "name": "omna-plugins",
+  "owner": {
+    "name": "Kah Vern Chiang"
+  },
+  "plugins": [
+    {
+      "name": "stardex-maintenance",
+      "source": "./plugins/stardex-maintenance",
+      "description": "Stardex hygiene for Omna: weekly emails and bounces, do-not-contact with expiry, non-negotiables, location tags and pipeline stages logged to a Google Sheet tracker, plus a daily scorecard sync from Granola.",
+      "version": "0.16.0"
+    }
+  ]
+}
